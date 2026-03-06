@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeadsLeap - The Lazy Marketer's Secret Weapon</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0fdf4;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.page-wrapper {
+  max-width: 1000px; width: 100%;
+  background: white;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 80px rgba(0,0,0,0.12);
+  display: flex;
+  flex-direction: row;
+}
+.left-panel {
+  flex: 1;
+  background: linear-gradient(160deg, #16a34a 0%, #15803d 50%, #166534 100%);
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.left-panel::before {
+  content: '';
+  position: absolute; top: -80px; right: -80px;
+  width: 250px; height: 250px;
+  background: rgba(255,255,255,0.07);
+  border-radius: 50%;
+}
+.left-panel::after {
+  content: '';
+  position: absolute; bottom: -60px; left: -60px;
+  width: 200px; height: 200px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 50%;
+}
+.tag {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  font-size: 11px; font-weight: 700;
+  padding: 6px 16px; border-radius: 50px;
+  text-transform: uppercase; letter-spacing: 2px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255,255,255,0.3);
+  width: fit-content;
+}
+h1 {
+  font-size: 36px; font-weight: 900;
+  color: #fff;
+  line-height: 1.2; margin-bottom: 20px;
+}
+h1 em { font-style: normal; color: #bbf7d0; }
+.feature-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.feature-list li {
+  display: flex; align-items: flex-start; gap: 12px;
+  color: rgba(255,255,255,0.9); font-size: 14px; line-height: 1.5;
+}
+.check {
+  width: 22px; height: 22px; flex-shrink: 0;
+  background: #4ade80; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; margin-top: 1px;
+}
+.proof {
+  margin-top: 30px; padding-top: 22px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+.proof-stat { color: #fff; }
+.proof-stat strong { font-size: 32px; font-weight: 900; color: #bbf7d0; }
+.proof-stat span { font-size: 13px; color: rgba(255,255,255,0.7); display: block; }
+.right-panel {
+  flex: 1; padding: 50px 45px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.form-title {
+  font-size: 22px; font-weight: 800; color: #14532d;
+  margin-bottom: 8px;
+}
+.form-subtitle {
+  font-size: 14px; color: #6b7280; margin-bottom: 28px; line-height: 1.6;
+}
+.input-group { display: flex; flex-direction: column; gap: 14px; margin-bottom: 20px; }
+.input-wrap {
+  position: relative;
+}
+.input-icon {
+  position: absolute; left: 16px; top: 50%;
+  transform: translateY(-50%); font-size: 16px;
+}
+.input-wrap input {
+  width: 100%; padding: 15px 16px 15px 46px;
+  background: #f9fafb; border: 2px solid #e5e7eb;
+  border-radius: 12px; color: #111; font-size: 15px;
+  font-family: 'Poppins', sans-serif; outline: none;
+  transition: border-color 0.3s;
+}
+.input-wrap input:focus { border-color: #16a34a; background: #fff; }
+.input-wrap input::placeholder { color: #9ca3af; }
+.submit-btn {
+  width: 100%; padding: 16px;
+  background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%);
+  color: white; font-size: 17px; font-weight: 700;
+  border: none; border-radius: 12px; cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 6px 24px rgba(22,163,74,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+  letter-spacing: 0.5px;
+}
+.submit-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(22,163,74,0.55); }
+.trust-row {
+  display: flex; align-items: center; gap: 8px;
+  margin-top: 16px; justify-content: center;
+  font-size: 12px; color: #9ca3af;
+}
+.trust-row span { font-size: 14px; }
+.divider { margin: 20px 0; display: flex; align-items: center; gap: 10px; }
+.divider hr { flex: 1; border: none; border-top: 1px solid #e5e7eb; }
+.divider span { font-size: 12px; color: #9ca3af; }
+.testimonial {
+  background: #f0fdf4; border-left: 3px solid #16a34a;
+  border-radius: 8px; padding: 14px 16px;
+  font-size: 13px; color: #374151; font-style: italic; line-height: 1.6;
+}
+.testimonial strong { font-style: normal; color: #14532d; }
+@media (max-width: 700px) {
+  .page-wrapper { flex-direction: column; }
+  h1 { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+  <div class="left-panel">
+    <div class="tag">&#x1F91F; Free Marketing Platform</div>
+    <h1>The <em>Lazy Marketer's</em> Secret to Free Traffic &amp; Passive Income</h1>
+    <ul class="feature-list">
+      <li><span class="check">&#x2713;</span><span>Get hands-free traffic flowing to your links 24/7 - no ads needed</span></li>
+      <li><span class="check">&#x2713;</span><span>FREE list-building tools with pro-level autoresponder</span></li>
+      <li><span class="check">&#x2713;</span><span>Track every click with advanced link analytics</span></li>
+      <li><span class="check">&#x2713;</span><span>Earn up to 50% recurring commissions effortlessly</span></li>
+      <li><span class="check">&#x2713;</span><span>Join a thriving community of 100K+ active members</span></li>
+    </ul>
+    <div class="proof">
+      <div class="proof-stat">
+        <strong>100,000+</strong>
+        <span>Marketers already growing with LeadsLeap</span>
+      </div>
+    </div>
+  </div>
+  <div class="right-panel">
+    <div class="form-title">Get FREE Instant Access!</div>
+    <div class="form-subtitle">Enter your details below and start getting real traffic to your offers today.</div>
+    <div class="testimonial">
+      "I went from zero traffic to 500+ daily visitors in my first month using LeadsLeap. The best free tool I've ever used!" - <strong>Sarah M., Affiliate Marketer</strong>
+    </div>
+    <div class="divider"><hr><span>Join free in 30 seconds</span><hr></div>
+    <form action="#" method="post">
+      <div class="input-group">
+        <div class="input-wrap">
+          <span class="input-icon">&#x1F464;</span>
+          <input type="text" name="fname" placeholder="First Name" required />
+        </div>
+        <div class="input-wrap">
+          <span class="input-icon">&#x1F4E7;</span>
+          <input type="email" name="email" placeholder="Email Address" required />
+        </div>
+      </div>
+      <button type="submit" class="submit-btn">&#x1F4B8; Claim My FREE Account Now!</button>
+    </form>
+    <div class="trust-row">
+      <span>&#x1F512;</span> No credit card. No spam. Cancel anytime.
+    </div>
+  </div>
+</div>
+</body>
+</html>
