@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeadsLeap - Discover the #1 Free Marketing System</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0a0a0a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.wrapper { max-width: 720px; width: 100%; }
+.top-bar {
+  background: linear-gradient(90deg, #ea580c, #f97316, #ea580c);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+  padding: 10px 20px; border-radius: 12px 12px 0 0;
+  text-align: center; color: white;
+  font-size: 13px; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase;
+}
+@keyframes shimmer { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.card {
+  background: #111111;
+  border: 1px solid #222;
+  border-top: none;
+  padding: 50px 50px 40px;
+  border-radius: 0 0 20px 20px;
+  text-align: center;
+}
+.eyebrow {
+  font-size: 12px; font-weight: 700;
+  color: #f97316; letter-spacing: 3px;
+  text-transform: uppercase; margin-bottom: 16px;
+}
+h1 {
+  font-size: 44px; font-weight: 900;
+  color: #ffffff; line-height: 1.1;
+  margin-bottom: 20px;
+}
+h1 .orange { color: #f97316; }
+h1 .underline {
+  text-decoration: underline;
+  text-decoration-color: #f97316;
+  text-underline-offset: 5px;
+}
+.subtitle {
+  font-size: 17px; color: #a1a1aa;
+  line-height: 1.7; margin-bottom: 36px;
+  max-width: 540px; margin-left: auto; margin-right: auto;
+}
+.value-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 12px; margin-bottom: 36px; text-align: left;
+}
+.val-item {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px; padding: 14px 16px;
+  display: flex; align-items: flex-start; gap: 10px;
+}
+.val-icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+.val-text { font-size: 13px; color: #e4e4e7; line-height: 1.5; }
+.val-text strong { color: #f97316; display: block; font-size: 14px; margin-bottom: 2px; }
+.form-box {
+  background: #1a1a1a; border: 1px solid #333;
+  border-radius: 16px; padding: 30px;
+  margin-bottom: 20px;
+}
+.form-label {
+  font-size: 18px; font-weight: 800; color: #fff;
+  margin-bottom: 6px;
+}
+.form-sublabel {
+  font-size: 13px; color: #71717a; margin-bottom: 20px;
+}
+.form-fields { display: flex; flex-direction: column; gap: 12px; }
+.field {
+  display: flex; align-items: center; gap: 12px;
+  background: #0f0f0f; border: 1.5px solid #333;
+  border-radius: 10px; padding: 0 16px;
+  transition: border-color 0.3s;
+}
+.field:focus-within { border-color: #f97316; }
+.field-icon { font-size: 16px; color: #52525b; }
+.field input {
+  flex: 1; padding: 15px 0;
+  background: transparent; border: none;
+  color: #fff; font-size: 15px;
+  font-family: 'Inter', sans-serif; outline: none;
+}
+.field input::placeholder { color: #52525b; }
+.cta {
+  width: 100%; padding: 18px;
+  background: linear-gradient(90deg, #ea580c, #f97316);
+  color: white; font-size: 18px; font-weight: 800;
+  border: none; border-radius: 12px; cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 8px 32px rgba(249,115,22,0.45);
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 16px;
+  letter-spacing: 0.5px;
+}
+.cta:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(249,115,22,0.65); }
+.cta-sub { font-size: 12px; opacity: 0.85; display: block; margin-top: 4px; font-weight: 400; }
+.social-proof {
+  display: flex; align-items: center; justify-content: center;
+  gap: 16px; margin-bottom: 12px;
+}
+.avatars { display: flex; }
+.avatar {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: linear-gradient(135deg, #f97316, #dc2626);
+  border: 2px solid #111; margin-left: -8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; color: white;
+}
+.avatar:first-child { margin-left: 0; }
+.proof-text { font-size: 13px; color: #71717a; text-align: left; }
+.proof-text strong { color: #e4e4e7; }
+.fine-print {
+  font-size: 11px; color: #3f3f46; text-align: center; line-height: 1.7;
+}
+.fine-print a { color: #52525b; text-decoration: underline; }
+@media (max-width: 580px) {
+  h1 { font-size: 30px; }
+  .card { padding: 36px 22px 28px; }
+  .value-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="top-bar">&#x1F525; WARNING: This Free Platform Is Changing the Game for Marketers</div>
+  <div class="card">
+    <div class="eyebrow">Discover the #1 Free Marketing System</div>
+    <h1>Finally - A <span class="orange">FREE</span> Platform That<br><span class="underline">Actually</span> Delivers Results</h1>
+    <p class="subtitle">LeadsLeap gives you everything you need to build a list, drive traffic, and earn commissions - without spending a single dollar on ads or tools.</p>
+    <div class="value-grid">
+      <div class="val-item">
+        <span class="val-icon">&#x1F4E1;</span>
+        <div class="val-text"><strong>Real Traffic Engine</strong>Genuine visitors from a network of motivated marketers - not bots</div>
+      </div>
+      <div class="val-item">
+        <span class="val-icon">&#x1F4DD;</span>
+        <div class="val-text"><strong>Free Autoresponder</strong>Send unlimited follow-up emails to your growing list</div>
+      </div>
+      <div class="val-item">
+        <span class="val-icon">&#x1F4CA;</span>
+        <div class="val-text"><strong>Advanced Analytics</strong>Track clicks, conversions, and earnings in real time</div>
+      </div>
+      <div class="val-item">
+        <span class="val-icon">&#x1F4B5;</span>
+        <div class="val-text"><strong>Earn While You Sleep</strong>Recurring affiliate commissions on every referral</div>
+      </div>
+    </div>
+    <div class="form-box">
+      <div class="form-label">&#x1F513; Get Instant FREE Access</div>
+      <div class="form-sublabel">Join 100,000+ marketers - it takes less than 60 seconds</div>
+      <form action="#" method="post">
+        <div class="form-fields">
+          <div class="field">
+            <span class="field-icon">&#x1F464;</span>
+            <input type="text" name="fname" placeholder="Your first name" required />
+          </div>
+          <div class="field">
+            <span class="field-icon">&#x2709;&#xFE0F;</span>
+            <input type="email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <button type="submit" class="cta">
+          &#x1F4B0; Activate My FREE Account Now
+          <span class="cta-sub">No credit card required &bull; Instant access</span>
+        </button>
+      </form>
+    </div>
+    <div class="social-proof">
+      <div class="avatars">
+        <div class="avatar">JK</div>
+        <div class="avatar">MT</div>
+        <div class="avatar">SR</div>
+        <div class="avatar">+</div>
+      </div>
+      <div class="proof-text">
+        <strong>2,847 people</strong> joined this week<br>and are already getting traffic
+      </div>
+    </div>
+    <div class="fine-print">
+      By submitting, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.<br>
+      We respect your privacy. Unsubscribe anytime.
+    </div>
+  </div>
+</div>
+</body>
+</html>
